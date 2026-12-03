@@ -1,6 +1,6 @@
 # Carlos Castrillo Sánchez
 
-I build data tools in Python. Three of my projects started with practical questions about Valencia's summer heat, plant monitoring and how robots learn in simulation.
+Cool things:
 
 | Project | What you can explore |
 | --- | --- |
